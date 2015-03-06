@@ -1,7 +1,6 @@
 eDoctor is a medical app which i have developed for my final project.
 
-Please See Our Quick Intro Page to save your time :-)
-Regards
+Hybrid, scalable and fast.
 
 Suhail Mumtaz Awan
 +923145069793
